@@ -67,10 +67,10 @@ Schneidman, Venclovas, Kozakov, and servers LZERD and CLUSPRO) and one
 scorer (Su) submitted medium-quality models, but no high-quality
 models were found.
 
-Only few groups submitted models of acceptable quality or better, but
-those models were virtually all of high quality: Schneidman, Karaca,
-Kozakov, Oda, and servers LZERD and CLUSPRO, and scorers Tam, Karaca
-and Engel.
+For T382, only few groups submitted models of acceptable quality or
+better, but those models were virtually all of high quality:
+Schneidman, Karaca, Kozakov, Oda, and servers LZERD and CLUSPRO, and
+scorers Tam, Karaca and Engel.
 
 T383 was seemingly the more difficult of the three, with only three
 predictor groups (Tam, Engel, Huang) and two scorer groups (Su, Tam)
