@@ -10,6 +10,85 @@ image:
 
 <hr />
 
+### Round 66
+
+Round 66 was organized in collaboration with [SEPIQ
+2026](https://huggingface.co/spaces/sepiq-2026/SEPIQ-2026-Challenge). SEPIQ
+-- Sequence-Based Epitope Prediction Intelligent Query -- is a
+community challenge for benchmarking computational methods that
+predict antibody-antigen interaction sites from VHH nanobody sequence
+data.
+
+This Round featured three targets corresponding to three different
+nanobodies binding to the same protein -- Receptor Tyrosine-protein
+Kinase ERBB-2.
+
+The figure shows the distribution of nanobody placement, for the
+ensemble of predictor and scorer submissions (up to 100 models per
+predictor); color coding of the spheres follows standard CAPRI
+classification yellow / blue / green / red for incorrect / acceptable
+/ medium / high.
+
+<center>
+<img src="files/round66label.png" width="800" />
+</center>
+
+Predictor Schneidman and Scorer Engel (Haddock team) were the only
+ones to submit acceptable models for all three targets in their
+top-5. Extending to top-10 adds predictors Guerois, Kihara and server
+LZerD, and scorers Venclovas and scoring server MDOCKPP. On Top-10,
+LZerD was the only predictor obtaining at least medium quality for all
+three targets.
+
+|Predictor|Top-1|Top-5|Top-10|
+|---|---|---|---|
+|Schneidman|2/1\*\*\*|3/1\*\*\*/1\*\*|3/1\*\*\*/1\*\*|
+|Kozakov|2/1\*\*\*|2/1\*\*\*/1\*\*|2/1\*\*\*/1\*\*|
+|LZERD|2/1\*\*\*|2/1\*\*\*/1\*\*|3/1\*\*\*/2\*\*|
+|CLUSPRO|1|2/1\*\*\*/1\*\*|2/1\*\*\*/1\*\*|
+|Karaca|2/1\*\*\*|2/1\*\*\*|2/1\*\*\*|
+|Oda|2/1\*\*\*|2/1\*\*\*|2/1\*\*\*|
+|Venclovas|1|2/1\*\*|2/1\*\*|
+|Guerois|1|1\*\*|3/1\*\*\*/1\*\*|
+|Brysbaert|2|2|2/1\*\*|
+|**Scorer**|**Top-1**|**Top-5**|**Top-10**|
+|Engel|1|3/1\*\*\*/1\*\*|3/1\*\*\*/1\*\*|
+|Karaca|2/1\*\*\*|2/1\*\*\*|2/1\*\*\*|
+|Tam|2/1\*\*\*|2/1\*\*\*|2/1\*\*\*|
+|Su|2|2/1\*\*|2/1\*\*|
+|Sharma|1|2/1\**|2/1\*\*|
+|Venclovas|1|2|3/1\*\*\*/1\*\*|
+|Zou|1|2|2/1\*\*|
+|MDOCKPP|1|1|3/1\*\*\*/1\*\*|
+
+T381 was globally well predicted, with most predictor groups
+submitting acceptable-quality models. Six predictors (Guerois,
+Schneidman, Venclovas, Kozakov, and servers LZERD and CLUSPRO) and one
+scorer (Su) submitted medium-quality models, but no high-quality
+models were found.
+
+Only few groups submitted models of acceptable quality or better, but
+those models were virtually all of high quality: Schneidman, Karaca,
+Kozakov, Oda, and servers LZERD and CLUSPRO, and scorers Tam, Karaca
+and Engel.
+
+T383 was seemingly the more difficult of the three, with only three
+predictor groups (Tam, Engel, Huang) and two scorer groups (Su, Tam)
+reaching acceptable in their Top-1, while two scorers (Engel and
+Sharma) obtained medium in top-5.
+
+Interestingly, this trend was not shown by MassiveFold, for which
+clearly T382 was the more difficult to predict. The MassiveFold models
+were available to predictors after the server deadline (meaning
+servers couldn't use them). MassiveFold produced no high-quality
+models.
+
+|MassiveFold|Total|High|Medium|Acceptable|Incorrect|
+|---|---|---|---|---|---|
+|**T381**|16080|0|857|6441|8782|
+|**T382**|16141|0|3|3|16135|
+|**T383**|16070|0|316|2358|13396|
+
 ### Round 61
 
 Round 61 features four targets, each a different antibody binding to
