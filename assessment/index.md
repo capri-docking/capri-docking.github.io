@@ -12,18 +12,31 @@ image:
 
 ### Round 66
 
-Round 66 was organized in collaboration with [SEPIQ
-2026](https://huggingface.co/spaces/sepiq-2026/SEPIQ-2026-Challenge). SEPIQ
--- Sequence-Based Epitope Prediction Intelligent Query -- is a
-community challenge for benchmarking computational methods that
-predict antibody-antigen interaction sites from VHH nanobody sequence
-data.
+Round 66 was organized jointly with SEPIQ 2026 (Sequence-Based Epitope
+Prediction Intelligent Query), a community challenge benchmarking the
+prediction of antibody-antigen interaction sites from VHH nanobody
+sequence data.  The three targets are previously unreleased cryo-EM
+structures of nanobody--Her2 complexes, determined for this Round by
+the cryo-EM group at Osaka University.
 
-This Round featured three targets corresponding to three different
-nanobodies binding to the same protein -- Receptor Tyrosine-protein
-Kinase ERBB-2.
+The same three complexes served as the ground truth for SEPIQ Track A,
+a residue-level prediction task run in parallel on the SEPIQ platform.
+Track A closed on 31 October 2026 and is currently under assessment;
+its results will be announced separately in late January 2027.
+Coordinates will be deposited in the Protein Data Bank and released
+after that announcement.
 
-The figure shows the distribution of nanobody placement, for the
+SEPIQ: [sepiq.uk](https://sepiq.uk/) --- challenge page:
+[huggingface.co](https://huggingface.co/spaces/sepiq-2026/SEPIQ-2026-Challenge)
+
+For Round 66 -- SEPIQ Track B -- Predictor Schneidman and Scorer Engel
+(Haddock team) were the only ones to submit acceptable models for all
+three targets in their top-5. Extending to top-10 adds predictors
+Guerois, Kihara and server LZerD, and scorers Venclovas and scoring
+server MDOCKPP. On Top-10, LZerD was the only predictor obtaining at
+least medium quality for all three targets.
+
+The figure below shows the distribution of nanobody placement, for the
 ensemble of predictor and scorer submissions (up to 100 models per
 predictor); color coding of the spheres follows standard CAPRI
 classification yellow / blue / green / red for incorrect / acceptable
@@ -32,13 +45,6 @@ classification yellow / blue / green / red for incorrect / acceptable
 <center>
 <img src="files/round66label.png" width="800" />
 </center>
-
-Predictor Schneidman and Scorer Engel (Haddock team) were the only
-ones to submit acceptable models for all three targets in their
-top-5. Extending to top-10 adds predictors Guerois, Kihara and server
-LZerD, and scorers Venclovas and scoring server MDOCKPP. On Top-10,
-LZerD was the only predictor obtaining at least medium quality for all
-three targets.
 
 |Predictor|Top-1|Top-5|Top-10|
 |---|---|---|---|
@@ -88,6 +94,9 @@ models.
 |**T381**|16080|0|857|6441|8782|
 |**T382**|16141|0|3|3|16135|
 |**T383**|16070|0|316|2358|13396|
+
+The full assessment data (csv file) will be made available once SEPIQ
+Track A results are published.
 
 ### Round 61
 
